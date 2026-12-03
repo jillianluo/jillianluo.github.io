@@ -1,0 +1,420 @@
+html {
+  overflow-x: hidden;
+}
+
+:root {
+  --grey50: #f2f2f2;
+  --grey100: #eee;
+  --grey200: #ccc;
+  --grey300: #aaa;
+  --grey400: #999;
+  --grey500: #777;
+  --grey600: #666;
+  --grey700: #555;
+  --grey800: #444;
+  --grey900: #333;
+  --blue100: #f0fcff;
+  --blue200: #c6f1fa;
+  --blue300: #a6dde8;
+  --status-red: #C04316;
+  --status-green: #31934C;
+
+  --accent-enroute-lt: #b7ddd0;
+  --accent-enroute-dk: #4a875e;
+
+  --accent-maker-lt: #fbe8a3;
+  --accent-maker-dk: #a47e1b;
+
+  --accent-wp-lt: #cbcff3;
+  --accent-wp-dk: #5252aa;
+
+  
+  --accent-cpq-lt: #71afe5;
+  --accent-cpq-dk: #0078d4;
+
+  --accent-ctx-dk: #05758a;
+
+  --padding-m: 8%;
+  --padding-s: 5%;
+}
+
+body {
+  /* max-width: 1400px; */
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: subpixel-antialiased;
+  /* font-family: 'Plus Jakarta Sans', sans-serif; */
+  font-family: 'DM Sans', sans-serif;
+  /* font-family: 'Poppins', sans-serif; */
+  /* font-family: canada-type-gibson, sans-serif; */
+  font-weight: 300;
+  /* overflow-x: hidden; */
+}
+/*header*/
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem var(--padding-m);
+}
+#menu {
+  display: none;
+}
+#homelink {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+#logo {
+  width: 54px;
+  /* display: inline-block; */
+  display: none;
+}
+#name {
+  font-family: 'Carter One', sans-serif;
+  /* font-family: active, sans-serif; */
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.2rem;
+  color: black;
+}
+
+a:link {
+  text-decoration: none;
+}
+a:visited {
+  text-decoration: none;
+}
+
+/* hide navigation altogether */
+#navigation {
+  display: none;
+}
+/* hide second tab */
+#navigation span:nth-child(2) {
+  display: none;
+}
+.submenu span:nth-child(2) {
+  display: none;
+}
+/* 
+#navigation a:link {  
+    color: var(--grey400);
+}
+#navigation a:visited {
+    color: var(--grey400);
+} 
+*/
+#navigation a:hover {
+  color: var(--grey600);
+}
+
+.tabs a {
+  margin-left: 3rem;
+  color: var(--grey400);
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+}
+.tabs.current a {
+  color: var(--grey700);
+}
+#social {
+  display: flex;
+  gap: 1rem;
+  justify-content: end;
+}
+#social a {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#social i {
+  font-size: 1.6rem;
+  color: var(--grey600);
+  transition: 0.5s;
+}
+#social a:hover {
+  transition: 0.5s;
+  background: var(--grey100);
+}
+
+#linkedin:hover i {
+  color: #0e76a8;
+}
+#instagram:hover i {
+  background: linear-gradient(
+    144deg,
+    rgba(78, 94, 213, 1) 0%,
+    rgba(228, 51, 95, 1) 47%,
+    rgba(253, 204, 103, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* intro section - hidden*/
+#intro {
+  display: none;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--grey800);
+  text-align: center;
+  line-height: 1.5;
+  margin: 4rem 0;
+  /* animation: fadein 0.8s forwards 18s ease-in-out; */
+}
+
+@keyframes fadein {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+/* typed intro */
+#typeindicator {
+  display: none;
+  margin-left: 1px;
+  border-left: 1px solid black;
+  animation: blink 1s ease-in-out infinite;
+}
+#intro.typing #typeindicator {
+  display: inline;
+}
+.st {
+  position: relative;
+}
+.st #stroke {
+  border-top: 3px solid var(--grey800);
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  /* animation: strike 0.5s ease-in-out 1 forwards;  */
+}
+#stroke.inmotion {
+  animation-name: strike;
+  animation-duration: 0.3s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes strike {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+#intro a:link {
+  color: var(--grey600);
+}
+#intro a:visited {
+  color: var(--grey600);
+}
+#intro a:hover {
+  text-decoration: underline;
+}
+
+/*projects*/
+#projects {
+  display: flex;
+  flex-direction: row;
+  padding: 2rem var(--padding-m);
+  gap: 3rem;
+  /* flex-wrap: wrap; */
+}
+
+.box {
+
+}
+.coverimg {
+  object-fit: cover;
+  width: 100%;
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 0.9);
+  position: relative;
+  top: 0px;
+  left: 0px;
+  transition: top 0.5s, left 0.5s;
+}
+.coverimg:hover {
+  box-shadow: none;
+  top: 8px;
+  left: 8px;
+}
+.boxlabel {
+  display: none;
+}
+.boxlabel a {
+  box-sizing: border-box;
+  color: var(--grey900);
+  font-size: 1.5rem;
+  position: relative;
+  transition: 0.5s;
+}
+.boxlabel a > span {
+  margin-right: 1rem;
+}
+.box:hover {
+    z-index: 1;
+}
+
+.boxlabel .projecttitle {
+  font-weight: 700;
+  color: var(--grey900);
+}
+.boxlabel .description {
+  color: var(--grey900);
+}
+.boxlabel .themetags span {
+  color: var(--grey700);
+}
+.boxlabel .access {
+  font-style: italic;
+  background: var(--grey900);
+  color: var(--grey100);
+}
+
+.boxlabel a::after {
+  content: "\21E2"
+}
+.boxlabel a:hover .stroke {
+  animation-name: strike;
+  animation-duration: 0.5s;
+  animation-fill-mode: forwards;
+}
+.stroke {
+  border-bottom: 2px solid;
+  position: absolute;
+  display: inline-block;
+  position: absolute;
+  bottom: 0;
+  width: 0;
+}
+
+@keyframes strike {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+#wildposts .boxlabel a:hover {
+  background: var(--accent-wp-lt);
+}
+#makersshack .boxlabel a:hover {
+  background: var(--accent-maker-lt);
+}
+#enroute .boxlabel a:hover {
+  background: var(--accent-enroute-lt);
+}
+/* .boxlabel > span::after {
+  content: " \00B7 ";
+} */
+
+/*footer*/
+#footer {
+  margin-top: 5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--grey400);
+}
+
+#footer p::after {
+  content: "\00A9  2026 Jillian Luo";
+}
+
+@media screen and (max-width: 1024px) {
+  #header {
+    padding: 1.5rem var(--padding-m);
+  }
+}
+
+@media screen and (max-width: 720px) {
+  body {
+    font-size: 0.8rem;
+  }
+  #header {
+    padding: 2rem var(--padding-s);
+    justify-content: center;
+  }
+  #homelink {
+    flex-direction: column;
+    gap: 0;
+  }
+  #navigation {
+    display: none;
+  }
+  #social {
+    display: none;
+  }
+  #projects {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  /*Hamburger menu, hidden*/
+  #menu {
+    display: block;
+    display: none !important;
+    position: relative;
+    margin: 0;
+    color: var(--grey300);
+    text-align: center;
+  }
+  label {
+    font-size: 3rem;
+    position: relative;
+    display: block;
+    transition: color 0.3s;
+    cursor: pointer;
+    text-align: center;
+  }
+  label:hover,
+  input:checked ~ label {
+    color: var(--grey500);
+  }
+  /*hide the inputs*/
+  input {
+    display: none;
+  }
+  /*show the second level menu of the selected voice*/
+  input:checked ~ .submenu {
+    max-height: 300px;
+    transition: max-height 0.5s ease-in;
+  }
+  /*style for the second level menu*/
+  .submenu {
+    max-height: 0;
+    padding: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    min-width: 100%;
+  }
+  .submenu p a {
+    display: block;
+    color: var(--grey300);
+    text-decoration: none;
+    /* font-size: 0.9rem; */
+    letter-spacing: 0.1rem;
+  }
+  .submenu p a:hover {
+    color: var(--grey500);
+  }
+}

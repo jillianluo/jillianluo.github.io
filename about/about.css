@@ -1,0 +1,65 @@
+#sociallinks {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  display: none;
+}
+#sociallinks a {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#sociallinks i {
+  font-size: 1.6rem;
+  color: var(--grey600);
+  transition: 0.5s;
+}
+#sociallinks a:hover {
+  transition: 0.5s;
+  background: var(--grey100);
+}
+
+#linkedin:hover i {
+  color: #0e76a8;
+}
+#vimeo:hover i {
+  color: #19b7ea;
+}
+#medium:hover i {
+  color: black;
+}
+#unsplash:hover i {
+  color: black;
+}
+#codepen:hover i {
+  color: black;
+}
+#instagram:hover i {
+  background: linear-gradient(
+    144deg,
+    rgba(78, 94, 213, 1) 0%,
+    rgba(228, 51, 95, 1) 47%,
+    rgba(253, 204, 103, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* not used */
+a.externallink {
+  font-style: italic;
+}
+a.externallink:hover {
+  color: var(--blue300);
+}
+a.externallink:link {
+  color: var(--grey600);
+}
+a.externallink:visited {
+  color: var(--grey600);
+}
